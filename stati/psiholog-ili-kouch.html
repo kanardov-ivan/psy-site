@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://kanardov.pro/img/photo.jpg">
 <meta property="article:published_time" content="2026-10-28">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Психолог или коуч: кейс собственника, который не мог отпустить управление", "description": "Разбор реального случая: собственник нанял коуча, чтобы научиться делегировать, но все договоренности разваливались. Чем коуч отличается от психолога и когда руководителю нужен именно психолог.", "datePublished": "2026-10-28", "dateModified": "2026-10-28", "inLanguage": "ru", "mainEntityOfPage": "https://kanardov.pro/stati/psiholog-ili-kouch.html", "image": "https://kanardov.pro/img/photo.jpg", "author": {"@type": "Person", "name": "Иван Канардов", "jobTitle": "Бизнес-психолог", "url": "https://kanardov.pro/"}, "publisher": {"@type": "Person", "name": "Иван Канардов", "url": "https://kanardov.pro/"}, "about": ["психолог для руководителя", "делегирование", "коучинг"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Иван Канардов, бизнес-психолог", "url": "https://kanardov.pro/", "image": "https://kanardov.pro/img/photo.jpg", "priceRange": "15 000 ₽", "address": {"@type": "PostalAddress", "addressLocality": "Москва", "addressRegion": "Москва", "addressCountry": "RU"}, "areaServed": [{"@type": "City", "name": "Москва"}, {"@type": "AdministrativeArea", "name": "Московская область"}], "sameAs": ["https://t.me/KanardovIvan", "https://www.b17.ru/kanardov/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Иван Канардов, бизнес-психолог", "url": "https://kanardov.pro/", "image": "https://kanardov.pro/img/photo.jpg", "priceRange": "15 000 ₽", "address": {"@type": "PostalAddress", "addressLocality": "Москва", "addressRegion": "Москва", "addressCountry": "RU"}, "areaServed": [{"@type": "City", "name": "Москва"}, {"@type": "AdministrativeArea", "name": "Московская область"}], "sameAs": ["https://t.me/KanardovIvan", "https://t.me/ivankanardov", "https://www.b17.ru/kanardov/"]}</script>
 <link rel="stylesheet" href="/style.css">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
@@ -44,6 +44,7 @@
       <a href="/#help">С чем помогаю</a>
       <a href="/ocenka.html">Оценка</a>
       <a href="/stati/">Статьи</a>
+      <a href="https://t.me/ivankanardov">Канал</a>
       <a href="/#formats">Форматы</a>
       <a href="/#about">Обо мне</a>
     </nav>
@@ -108,6 +109,7 @@
 <footer class="foot">
   <div class="wrap foot__in">
     <span>© Иван Канардов, 2026</span>
+    <a href="https://t.me/ivankanardov">Telegram-канал «Бизнес-психолог»</a>
     <a href="/privacy.html">Политика конфиденциальности</a>
   </div>
 </footer>
@@ -116,7 +118,8 @@
 document.addEventListener('click', function (e) {
   var a = e.target.closest('a[href]');
   if (!a || typeof ym !== 'function') return;
-  if (a.href.indexOf('t.me/') !== -1) ym(113655738, 'reachGoal', 'telegram_click');
+  if (a.href.indexOf('t.me/ivankanardov') !== -1) ym(113655738, 'reachGoal', 'channel_click');
+  else if (a.href.indexOf('t.me/') !== -1) ym(113655738, 'reachGoal', 'telegram_click');
   else if (a.href.indexOf('mailto:') === 0) ym(113655738, 'reachGoal', 'email_click');
 });
 </script>

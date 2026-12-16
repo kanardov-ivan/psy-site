@@ -36,6 +36,7 @@
       <a href="/#help">С чем помогаю</a>
       <a href="/ocenka.html">Оценка</a>
       <a href="/stati/">Статьи</a>
+      <a href="https://t.me/ivankanardov">Канал</a>
       <a href="/#formats">Форматы</a>
       <a href="/#about">Обо мне</a>
     </nav>
@@ -74,6 +75,7 @@
 <footer class="foot">
   <div class="wrap foot__in">
     <span>© Иван Канардов, 2026</span>
+    <a href="https://t.me/ivankanardov">Telegram-канал «Бизнес-психолог»</a>
     <a href="/privacy.html">Политика конфиденциальности</a>
   </div>
 </footer>
@@ -82,7 +84,8 @@
 document.addEventListener('click', function (e) {
   var a = e.target.closest('a[href]');
   if (!a || typeof ym !== 'function') return;
-  if (a.href.indexOf('t.me/') !== -1) ym(113655738, 'reachGoal', 'telegram_click');
+  if (a.href.indexOf('t.me/ivankanardov') !== -1) ym(113655738, 'reachGoal', 'channel_click');
+  else if (a.href.indexOf('t.me/') !== -1) ym(113655738, 'reachGoal', 'telegram_click');
   else if (a.href.indexOf('mailto:') === 0) ym(113655738, 'reachGoal', 'email_click');
 });
 </script>
